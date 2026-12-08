@@ -17,7 +17,7 @@ Rates are calculated within each segment. These patterns describe associations i
 
 ## Run the analysis
 
-Use Python 3.11 or newer. Place your authorized copy of `Customer-Churn.csv` beside the notebook. From the repository folder, run:
+Use Python 3.11 or newer. The repository includes `Customer-Churn.csv` beside the notebook. From the repository folder, run:
 
 ```bash
 python -m pip install -r requirements.txt
