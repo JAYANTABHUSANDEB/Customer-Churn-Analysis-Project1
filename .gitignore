@@ -1,0 +1,5 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+tel_churn.csv
+Customer-Churn.csv
